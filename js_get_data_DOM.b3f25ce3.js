@@ -1,0 +1,2 @@
+"use strict";for(var totalPopulation=0,population=document.getElementsByClassName("population"),i=0;i<population.length;i++){var t=parseInt(population[i].textContent.split(",").join(""));totalPopulation+=t}document.getElementsByClassName("total-population")[0].textContent=totalPopulation.toLocaleString(),document.getElementsByClassName("average-population")[0].textContent=(totalPopulation/population.length).toLocaleString();
+//# sourceMappingURL=js_get_data_DOM.b3f25ce3.js.map
